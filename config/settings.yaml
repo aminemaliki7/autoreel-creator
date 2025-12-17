@@ -1,0 +1,52 @@
+# AutoReel Creator Configuration
+# Minimalist Black Template Design
+
+# Branding Settings
+branding:
+  username: "@Hirely"                    # Your social media handle
+  font_path: null                        # Path to custom font (null = use system Arial/Helvetica)
+  quote_font_size: 48                    # Main quote text size (adjust for longer/shorter quotes)
+  username_font_size: 36                 # Username text size at bottom-left
+
+# Video settings
+video:
+  duration: 7                            # seconds
+  width: 1080
+  height: 1920
+  fps: 30
+  fade_in: 1.0                           # Video fade-in duration (seconds)
+  fade_out: 0.5                          # Video fade-out duration (seconds)
+  zoom_effect: true                      # Keep for future use (not currently implemented)
+  zoom_intensity: 1.1                    # Keep for future use (not currently implemented)
+  
+# Audio settings
+audio:
+  volume: 0.8                            # 0.0 to 1.0
+  fade_in: 0.5                           # seconds
+  fade_out: 0.5                          # seconds
+
+# Paths
+paths:
+  data: "data/content.xlsx"
+  generated_csv: "data/generated.csv"
+  templates: "templates"
+  sounds: "sounds"
+  rendered_images: "rendered/images"
+  rendered_videos: "rendered/videos"
+  ready_to_post: "ready_to_post"
+
+# Templates
+templates:
+  default: "reel_minimal.html"
+  dark: "reel_dark.html"
+
+# Content settings
+content:
+  max_title_length: 60
+  max_text_length: 150
+  hashtag_limit: 10
+
+# Browser settings
+browser:
+  headless: true
+  timeout: 30000                         # milliseconds

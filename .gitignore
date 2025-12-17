@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Data and Logs
+logs/*.log
+data/*.csv
+data/*.xlsx
+
+# Media (The heavy stuff)
+ready_to_post/
+rendered/
+sounds/
+
+# Environment
+.env
+venv/

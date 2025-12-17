@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="w-full h-full bg-black flex items-center justify-center relative overflow-hidden">
+    <!-- Gradient overlay -->
+    <div class="absolute inset-0 bg-gradient-to-br from-purple-900/20 via-black to-blue-900/20"></div>
+    
+    <div class="safe-content w-full h-full flex flex-col items-center justify-center space-y-20 relative z-10">
+        <!-- Title - White, fully visible (no animation for screenshot) -->
+        <h1 class="text-7xl font-black text-white leading-tight tracking-tight text-center px-8" style="max-width: 900px;">
+            {{ title }}
+        </h1>
+        
+        <!-- Text - White, fully visible -->
+        <p class="text-4xl text-white leading-relaxed font-light text-center px-12" style="max-width: 850px;">
+            {{ text }}
+        </p>
+        
+        <!-- Decorative line -->
+        <div class="flex items-center justify-center gap-4">
+            <div class="w-20 h-1 bg-gradient-to-r from-transparent via-white to-transparent"></div>
+            <div class="w-3 h-3 rounded-full bg-white"></div>
+            <div class="w-20 h-1 bg-gradient-to-r from-transparent via-white to-transparent"></div>
+        </div>
+    </div>
+</div>
+{% endblock %}
